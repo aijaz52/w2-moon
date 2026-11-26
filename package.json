@@ -1,0 +1,9 @@
+{
+  "name": "w2-moon",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node main.ts",
+    "build": "node --check main.ts && node main.ts"
+  }
+}
